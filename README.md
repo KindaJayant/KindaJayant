@@ -1,23 +1,25 @@
 # Jayant Singh Bisht
 
-Associate Product Manager at [SuperInvesting](https://superinvesting.ai/) · Former AI Engineer Intern at The Future University · Thapar '26
+I work on [SuperInvesting](https://superinvesting.ai/), an equity research product for Indian investors. I started in AI engineering and now work as an Associate Product Manager.
 
-I work on the cost of answering financial research questions, how customers get help, and how we evaluate model changes. I started by testing handoffs between seven AI agents and built a Promptfoo suite with over 350 cases.
+[Portfolio](https://jayantsinghbisht.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jayantsinghbisht/) · [Résumé](https://jayantsinghbisht.vercel.app/Jayant_Singh_Bisht_Resume.pdf)
 
-[Portfolio and interactive demos](https://jayantsinghbisht.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jayantsinghbisht/) · [Email](mailto:iamjayant246@gmail.com)
+## How much should one answer cost?
 
-## Merged contributions
+Our research agents could write seven drafts before a customer saw one answer. I proposed letting one writer query the underlying tools and led launch testing. The hard part was catching answers that sounded complete even when the model stopped looking for evidence too early.
 
-- [Promptfoo #8330](https://github.com/promptfoo/promptfoo/pull/8330) — exposed grading provider metadata so a result can be traced to its provider.
-- [OpenSRE #362](https://github.com/Tracer-Cloud/opensre/pull/362) — added Notion integration, onboarding and connection verification.
+[Read the rollout and cost analysis →](https://jayantsinghbisht.vercel.app/#ai-cost)
 
-## Research
+## Things you can try
 
-I co-authored [Evaluating Financial Intelligence in Large Language Models](https://arxiv.org/abs/2603.08704), a March 2026 preprint comparing five systems on more than 95 financial research questions. I worked on one of the systems evaluated.
+| Project | A failure to reproduce | Links |
+| --- | --- | --- |
+| DataBridge | Two files agree to the last paisa, but four payment IDs need review. | [Compare deposits](https://jayantsinghbisht.vercel.app/projects/databridge/) · [Code](https://github.com/KindaJayant/databridge) |
+| EvalForge | A new model fixes a citation and gets the company wrong. Its overall score stays flat. | [Inspect the regression](https://jayantsinghbisht.vercel.app/projects/evalforge/) · [Code](https://github.com/KindaJayant/evalforge) |
+| Incident Atlas | A release lands just before an outage on an unrelated service. | [Trace events](https://jayantsinghbisht.vercel.app/projects/incident-atlas/) · [Code](https://github.com/KindaJayant/incident-atlas) |
 
-## Projects
+## Contributions
 
-- [PromptOps](https://github.com/KindaJayant/PromptOps-Tool) — version and evaluate prompts before promoting a change.
-- [Codebase Onboarding Agent](https://github.com/KindaJayant/codebase-onboarding-agent) — local indexing with remote model analysis via OpenRouter. Use public examples.
-
-Python · SQL · TypeScript · FastAPI · React · ClickHouse · Promptfoo
+- [Promptfoo #8330](https://github.com/promptfoo/promptfoo/pull/8330) — exposed grading provider metadata so developers can trace a score to its evaluator.
+- [OpenSRE #362](https://github.com/Tracer-Cloud/opensre/pull/362) — added Notion onboarding and connection verification.
+- [Evaluating Financial Intelligence in Large Language Models](https://arxiv.org/abs/2603.08704) — co-authored a comparison of five systems on 95+ equity research questions. I worked on one of the systems evaluated.
