@@ -15,7 +15,7 @@ Our research agents could write seven drafts before a customer saw one answer. I
 | Project | Question | Explore |
 | --- | --- | --- |
 | Indian Banking Observatory | Does the same bank perform well for both sending and receiving UPI payments? | [Compare banks](https://jayantsinghbisht.vercel.app/projects/indian-banking-observatory/) |
-| Trace Review | When does an AI support reply risk a second payment? | [Review paired answers on 12 synthetic cases](https://jayantsinghbisht.vercel.app/projects/trace-review/) |
+| The SIP Calendar | Would last period’s best SIP date still win in the next period? | [Replay four funds](https://jayantsinghbisht.vercel.app/projects/sip-calendar/) · [Inspect the backtest](https://github.com/KindaJayant/jayant-portfolio/tree/main/projects/sip-calendar) |
 | DataBridge | What if a worker dies after the bank credits a payment? | [Run the crash test](https://github.com/KindaJayant/databridge/tree/main/recovery) · [Reconcile two files](https://jayantsinghbisht.vercel.app/projects/databridge/) |
 
 ## Contributions
