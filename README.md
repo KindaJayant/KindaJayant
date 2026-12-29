@@ -6,17 +6,17 @@ I work on [SuperInvesting](https://superinvesting.ai/), an equity research produ
 
 ## How much should one answer cost?
 
-Our research agents could write seven drafts before a customer saw one answer. I proposed letting one writer query the underlying tools and led launch testing. The hard part was catching answers that sounded complete even when the model stopped looking for evidence too early.
+Our research agents could write seven drafts before a customer saw one answer. I proposed letting one writer query the underlying tools and led launch testing. From September to November 2026, blended cost per million tokens fell 84.5% and total spend fell 92.6% across the shared OpenRouter workspace. These figures include other workloads. The hard part was catching answers that sounded complete even when the model stopped looking for evidence too early.
 
 [Read the rollout and cost analysis →](https://jayantsinghbisht.vercel.app/#ai-cost)
 
 ## Things you can try
 
-| Project | A failure to reproduce | Links |
+| Project | Question | Explore |
 | --- | --- | --- |
-| DataBridge | Two files agree to the last paisa, but four payment IDs need review. | [Compare deposits](https://jayantsinghbisht.vercel.app/projects/databridge/) · [Code](https://github.com/KindaJayant/databridge) |
-| EvalForge | A new model fixes a citation and gets the company wrong. Its overall score stays flat. | [Inspect the regression](https://jayantsinghbisht.vercel.app/projects/evalforge/) · [Code](https://github.com/KindaJayant/evalforge) |
-| Incident Atlas | A release lands just before an outage on an unrelated service. | [Trace events](https://jayantsinghbisht.vercel.app/projects/incident-atlas/) · [Code](https://github.com/KindaJayant/incident-atlas) |
+| Indian Banking Observatory | Does the same bank perform well for both sending and receiving UPI payments? | [Compare banks](https://jayantsinghbisht.vercel.app/projects/indian-banking-observatory/) |
+| Trace Review | When does an AI support reply risk a second payment? | [Review paired answers on 12 synthetic cases](https://jayantsinghbisht.vercel.app/projects/trace-review/) |
+| DataBridge | What if a worker dies after the bank credits a payment? | [Run the crash test](https://github.com/KindaJayant/databridge/tree/main/recovery) · [Reconcile two files](https://jayantsinghbisht.vercel.app/projects/databridge/) |
 
 ## Contributions
 
