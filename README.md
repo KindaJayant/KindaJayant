@@ -14,9 +14,9 @@ Our research agents could write seven drafts before a customer saw one answer. I
 
 | Project | Question | Explore |
 | --- | --- | --- |
-| Indian Banking Observatory | Does the same bank perform well for both sending and receiving UPI payments? | [Compare banks](https://jayantsinghbisht.vercel.app/projects/indian-banking-observatory/) |
-| The SIP Calendar | Would last period’s best SIP date still win in the next period? | [Replay four funds](https://jayantsinghbisht.vercel.app/projects/sip-calendar/) · [Inspect the backtest](https://github.com/KindaJayant/jayant-portfolio/tree/main/projects/sip-calendar) |
-| DataBridge | What if a worker dies after the bank credits a payment? | [Run the crash test](https://github.com/KindaJayant/databridge/tree/main/recovery) · [Reconcile two files](https://jayantsinghbisht.vercel.app/projects/databridge/) |
+| Indian Banking Observatory | How reliable are UPI payments, and how do brokers handle complaint backlogs? | [Compare banks](https://jayantsinghbisht.vercel.app/projects/indian-banking-observatory/) · [Review four brokers](https://jayantsinghbisht.vercel.app/projects/indian-banking-observatory/#brokers) |
+| The SIP Calendar | Which funds lost money over rolling windows, and what did skipping payments cost? | [Compare nine funds](https://jayantsinghbisht.vercel.app/projects/sip-calendar/) · [Inspect the backtest](https://github.com/KindaJayant/jayant-portfolio/tree/main/projects/sip-calendar) |
+| DataBridge | What slips through when two totals match or an AI answer quotes the wrong row? | [Run the crash test](https://github.com/KindaJayant/databridge/tree/main/recovery) · [Audit financial claims](https://jayantsinghbisht.vercel.app/projects/databridge/#filings) |
 
 ## Contributions
 
