@@ -26,4 +26,4 @@ To reproduce the payment test, clone [DataBridge](https://github.com/KindaJayant
 
 - [Promptfoo #8330](https://github.com/promptfoo/promptfoo/pull/8330) — exposed grading provider metadata so developers can trace a score to its evaluator.
 - [OpenSRE #362](https://github.com/Tracer-Cloud/opensre/pull/362) — added Notion onboarding and connection verification.
-- [Evaluating Financial Intelligence in Large Language Models](https://arxiv.org/abs/2603.08704) — co-authored a comparison of five systems on 95+ equity research questions. I worked on one of the systems evaluated.
+- [Evaluating Financial Intelligence in Large Language Models](https://arxiv.org/abs/2603.08704) — co-authored a comparison of five systems on equity research questions. I worked on one of the systems evaluated.
