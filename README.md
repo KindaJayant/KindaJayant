@@ -4,19 +4,23 @@ I work on [SuperInvesting](https://superinvesting.ai/), an equity research produ
 
 [Portfolio](https://jayantsinghbisht.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jayantsinghbisht/) · [Résumé](https://jayantsinghbisht.vercel.app/Jayant_Singh_Bisht_Resume.pdf)
 
-## How much should one answer cost?
+## Product decisions
 
-Our research agents could write seven drafts before a customer saw one answer. I proposed letting one writer query the underlying tools and led launch testing. From September to November 2026, blended cost per million tokens fell 84.5% and total spend fell 92.6% across the shared OpenRouter workspace. These figures include other workloads. The hard part was catching answers that sounded complete even when the model stopped looking for evidence too early.
+[One question, seven drafts](https://jayantsinghbisht.vercel.app/#ai-cost) · I proposed one writer with access to research tools and led launch testing. We had to catch a new failure when the writer stopped gathering evidence too early. The case study separates an 84.5% drop in blended cost per million tokens from a 92.6% fall in total spend across the shared workspace.
 
-[Read the rollout and cost analysis →](https://jayantsinghbisht.vercel.app/#ai-cost)
+[When a reply closed the ticket](https://jayantsinghbisht.vercel.app/#help-support) · I redesigned a one-way support form around a harder question. How can a customer tell us a fix failed without starting over?
 
-## Things you can try
+[Can a model recognise a masked company?](https://jayantsinghbisht.vercel.app/#stock-scoring) · A point-in-time experiment that passed the numerical checks and exposed an identity leak.
 
-| Project | Question | Explore |
+## Reproduce the research
+
+| Question | Explore | Inspect |
 | --- | --- | --- |
-| Indian Banking Observatory | How reliable are UPI payments, and how do brokers handle complaint backlogs? | [Compare banks](https://jayantsinghbisht.vercel.app/projects/indian-banking-observatory/) · [Review four brokers](https://jayantsinghbisht.vercel.app/projects/indian-banking-observatory/#brokers) |
-| The SIP Calendar | Which funds lost money over rolling windows, and what did skipping payments cost? | [Compare nine funds](https://jayantsinghbisht.vercel.app/projects/sip-calendar/) · [Inspect the backtest](https://github.com/KindaJayant/jayant-portfolio/tree/main/projects/sip-calendar) |
-| DataBridge | What slips through when two totals match or an AI answer quotes the wrong row? | [Run the crash test](https://github.com/KindaJayant/databridge/tree/main/recovery) · [Audit financial claims](https://jayantsinghbisht.vercel.app/projects/databridge/#filings) |
+| Did a different SIP start month change the outcome? | [Compare nine funds](https://jayantsinghbisht.vercel.app/projects/sip-calendar/#reliability) | [Cash-flow tests](https://github.com/KindaJayant/jayant-portfolio/blob/main/projects/sip-calendar/test.mjs) |
+| What changes when bank complaints are adjusted for size? | [Switch the denominator](https://jayantsinghbisht.vercel.app/projects/indian-banking-observatory/#base) | [Data sources and limitations](https://github.com/KindaJayant/jayant-portfolio/tree/main/projects/indian-banking-observatory) |
+| Can a worker retry after a bank has already credited the payment? | [Reconcile a file](https://jayantsinghbisht.vercel.app/projects/databridge/) | [Simulate a crash](https://github.com/KindaJayant/databridge/tree/main/recovery) |
+
+To reproduce the payment test, clone [DataBridge](https://github.com/KindaJayant/databridge) and run `npm run test:crash` from the repository root. The test sends 100 deliveries, kills a worker after the simulated bank commits, then checks that recovery leaves one credit.
 
 ## Contributions
 
