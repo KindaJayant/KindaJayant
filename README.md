@@ -1,29 +1,33 @@
 # Jayant Singh Bisht
 
-I work on [SuperInvesting](https://superinvesting.ai/), an equity research product for Indian investors. I started in AI engineering and now work as an Associate Product Manager.
+Associate Product Manager at [SuperInvesting](https://superinvesting.ai/) · Chandigarh, India
 
-[Portfolio](https://jayantsinghbisht.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jayantsinghbisht/) · [Résumé](https://jayantsinghbisht.vercel.app/Jayant_Singh_Bisht_Resume.pdf)
+I work on equity research tools for Indian investors. I started out testing AI systems. The question I still ask when reviewing a release is **what could go wrong even if every number is correct?**
 
-## Product decisions
+[Portfolio](https://jayantsinghbisht.vercel.app/) · [Résumé](https://jayantsinghbisht.vercel.app/Jayant_Singh_Bisht_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jayantsinghbisht/)
 
-[One question, seven drafts](https://jayantsinghbisht.vercel.app/#ai-cost) · I proposed one writer with access to research tools and led launch testing. We had to catch a new failure when the writer stopped gathering evidence too early. The case study separates an 84.5% drop in blended cost per million tokens from a 92.6% fall in total spend across the shared workspace.
+## Three failures worth reproducing
 
-[When a reply closed the ticket](https://jayantsinghbisht.vercel.app/#help-support) · I redesigned a one-way support form around a harder question. How can a customer tell us a fix failed without starting over?
+**A report about the wrong company**  
+A search for Reliance Industries surfaced Reliance Power. The report still had all six sections. In ResearchAgent I check the ticker against the quote and the issuer against the final report. Individual news items can still be wrong.  
+[Run the regression test](https://github.com/KindaJayant/analyst-project/blob/main/evidence.test.mjs) · [Inspect the checks](https://github.com/KindaJayant/analyst-project/blob/main/src/lib/evidence.ts)
 
-[Can a model recognise a masked company?](https://jayantsinghbisht.vercel.app/#stock-scoring) · A point-in-time experiment that passed the numerical checks and exposed an identity leak.
+**A payment that succeeded before the worker crashed**  
+DataBridge simulates a bank credit followed by a crash before acknowledgement. The recovery test delivers the same payment 100 times and checks that the simulated bank recorded one credit.  
+[Try reconciliation](https://jayantsinghbisht.vercel.app/projects/databridge/) · [Inspect the crash test](https://github.com/KindaJayant/databridge/tree/main/recovery)
 
-## Reproduce the research
+**A bank ranking that changed when I checked coverage**  
+My first comparison used six complete histories. Adding 249 monthly observations for three more banks changed the leader from HDFC to Axis for median technical declines on outgoing UPI payments, December 2025 through November 2026.  
+[Compare nine banks](https://jayantsinghbisht.vercel.app/projects/indian-banking-observatory/) · [Download the data](https://github.com/KindaJayant/jayant-portfolio/blob/main/projects/second-attempt/history.csv) · [Explore my SIP research](https://jayantsinghbisht.vercel.app/projects/sip-calendar/)
 
-| Question | Explore | Inspect |
-| --- | --- | --- |
-| Did a different SIP start month change the outcome? | [Compare nine funds](https://jayantsinghbisht.vercel.app/projects/sip-calendar/#reliability) | [Cash-flow tests](https://github.com/KindaJayant/jayant-portfolio/blob/main/projects/sip-calendar/test.mjs) |
-| What changes when bank complaints are adjusted for size? | [Switch the denominator](https://jayantsinghbisht.vercel.app/projects/indian-banking-observatory/#base) | [Data sources and limitations](https://github.com/KindaJayant/jayant-portfolio/tree/main/projects/indian-banking-observatory) |
-| Can a worker retry after a bank has already credited the payment? | [Reconcile a file](https://jayantsinghbisht.vercel.app/projects/databridge/) | [Simulate a crash](https://github.com/KindaJayant/databridge/tree/main/recovery) |
+## Decisions at SuperInvesting
 
-To reproduce the payment test, clone [DataBridge](https://github.com/KindaJayant/databridge) and run `npm run test:crash` from the repository root. The test sends 100 deliveries, kills a worker after the simulated bank commits, then checks that recovery leaves one credit.
+- [Research chat](https://jayantsinghbisht.vercel.app/#ai-cost) — I proposed replacing specialist drafts with one writer and led launch checks. Across our shared OpenRouter workspace, cost per million tokens fell 84.5% and spend fell 92.6% from September to November 2026. Volume and model mix also changed, so I can’t isolate the redesign’s contribution.
+- [Support](https://jayantsinghbisht.vercel.app/#help-support) — I redesigned the reply flow so a customer could reopen a case with its history intact. Customers initiated 357 of 389 reopening events.
+- [Historical scoring](https://jayantsinghbisht.vercel.app/#stock-scoring) — In an initial pilot, the model passed 20 of 20 numerical checks but identified the issuer in 3 of 10 masked trials. That left a route for hindsight to influence a backtest.
 
-## Contributions
+## Open source and research
 
-- [Promptfoo #8330](https://github.com/promptfoo/promptfoo/pull/8330) — exposed grading provider metadata so developers can trace a score to its evaluator.
-- [OpenSRE #362](https://github.com/Tracer-Cloud/opensre/pull/362) — added Notion onboarding and connection verification.
-- [Evaluating Financial Intelligence in Large Language Models](https://arxiv.org/abs/2603.08704) — co-authored a comparison of five systems on equity research questions. I worked on one of the systems evaluated.
+[Promptfoo #8330](https://github.com/promptfoo/promptfoo/pull/8330) · Made the grading provider traceable in evaluation results.  
+[OpenSRE #362](https://github.com/Tracer-Cloud/opensre/pull/362) · Added Notion onboarding and connection verification.  
+[AFIB preprint](https://arxiv.org/abs/2603.08704) · Co-authored a comparison of five financial research systems, including the one I worked on.
