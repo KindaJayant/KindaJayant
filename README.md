@@ -13,8 +13,8 @@ A search for Reliance Industries surfaced Reliance Power. The report still had a
 [Run the regression test](https://github.com/KindaJayant/analyst-project/blob/main/evidence.test.mjs) · [Inspect the checks](https://github.com/KindaJayant/analyst-project/blob/main/src/lib/evidence.ts)
 
 **A payment that succeeded before the worker crashed**  
-DataBridge simulates a bank credit followed by a crash before acknowledgement. The recovery test delivers the same payment 100 times and checks that the simulated bank recorded one credit.  
-[Try reconciliation](https://jayantsinghbisht.vercel.app/projects/databridge/) · [Inspect the crash test](https://github.com/KindaJayant/databridge/tree/main/recovery)
+I stopped a DataBridge worker after the simulated bank credited ₹399 but before the queue recorded success. In ten local runs, 100 deliveries of the same payment led to one credit per run. Safe retries depended on the receiving bank recognising the original payment ID.  
+[See the ten runs](https://jayantsinghbisht.vercel.app/projects/databridge/recovery.html) · [Inspect the crash test](https://github.com/KindaJayant/databridge/tree/main/recovery)
 
 **A bank ranking that changed when I checked coverage**  
 My first comparison used six complete histories. Adding 249 monthly observations for three more banks changed the leader from HDFC to Axis for median technical declines on outgoing UPI payments, December 2025 through November 2026.  
